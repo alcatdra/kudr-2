@@ -1,0 +1,289 @@
+.header {
+  position: relative;
+  z-index: 30;
+  padding: 1rem 0 0;
+}
+
+.wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--header-height);
+  padding: 1rem 1.1rem;
+  border: 1px solid rgba(255, 255, 255, 0.54);
+  border-radius: 1.75rem;
+  background: rgba(255, 255, 255, 0.65);
+  backdrop-filter: blur(20px);
+  box-shadow: var(--shadow-soft);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  min-width: 0;
+}
+
+.logoFrame {
+  display: grid;
+  place-items: center;
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 1.3rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.92), rgba(234, 246, 251, 0.96));
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.68);
+}
+
+.logo {
+  width: 2.65rem;
+  height: auto;
+}
+
+.brandText {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.brandTitle {
+  font-family: var(--font-accent);
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.brandSubtitle {
+  color: var(--color-ink-soft);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  flex: 1;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+}
+
+.navLink {
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  color: var(--color-ink);
+  font-weight: 700;
+  transition:
+    background-color var(--motion-base) var(--easing-standard),
+    color var(--motion-base) var(--easing-standard);
+}
+
+.navLink:hover {
+  background: rgba(15, 110, 140, 0.08);
+  color: var(--color-sea-deep);
+}
+
+.cityPicker,
+.menuCluster {
+  position: relative;
+}
+
+.cityButton {
+  min-height: 3.25rem;
+  padding-inline: 1rem 1.1rem;
+  font-size: 0.96rem;
+}
+
+.cityLabel {
+  color: var(--color-ink-soft);
+}
+
+.trialButton {
+  min-height: 3.25rem;
+}
+
+.menuToggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.8rem;
+  min-height: 3.25rem;
+  padding: 0.7rem 1rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--color-ink);
+  font-weight: 700;
+  backdrop-filter: blur(18px);
+  transition:
+    transform var(--motion-base) var(--easing-standard),
+    box-shadow var(--motion-base) var(--easing-standard);
+}
+
+.menuToggle:hover,
+.mobileMenuButton:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.burger {
+  display: inline-grid;
+  gap: 0.2rem;
+}
+
+.burger span {
+  display: block;
+  width: 1rem;
+  height: 2px;
+  border-radius: 999px;
+  background: currentColor;
+}
+
+.separator {
+  width: 1px;
+  height: 1.15rem;
+  background: rgba(18, 50, 75, 0.18);
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 0.75rem);
+  right: 0;
+  display: grid;
+  gap: 0.35rem;
+  min-width: 14rem;
+  padding: 0.55rem;
+}
+
+.menuDropdown {
+  min-width: 13rem;
+}
+
+.menuItem {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 3rem;
+  padding: 0.75rem 0.9rem;
+  border: 0;
+  border-radius: 1rem;
+  background: transparent;
+  color: var(--color-ink);
+  font-weight: 600;
+  text-align: left;
+  transition:
+    background-color var(--motion-fast) var(--easing-standard),
+    color var(--motion-fast) var(--easing-standard),
+    transform var(--motion-fast) var(--easing-standard);
+}
+
+.menuItem:hover {
+  background: rgba(15, 110, 140, 0.08);
+  color: var(--color-sea-deep);
+  transform: translateX(2px);
+}
+
+.mobileActions {
+  display: none;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.mobileDropdownWrap {
+  display: none;
+  margin-top: 0.75rem;
+}
+
+.mobileDropdown {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.55rem;
+}
+
+.mobileMeta {
+  display: grid;
+  gap: 0.55rem;
+  padding: 0.2rem;
+}
+
+.mobileMetaLabel {
+  color: var(--color-ink-soft);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mobileCities {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.mobileCityButton {
+  min-height: 2.6rem;
+  padding: 0.7rem 0.9rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.82);
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+.mobileMenuButton {
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--color-ink);
+  backdrop-filter: blur(18px);
+}
+
+.mobileTrialButton {
+  min-height: 3.25rem;
+  padding-inline: 1rem;
+}
+
+@media (max-width: 1080px) {
+  .nav,
+  .cityPicker,
+  .trialButton,
+  .menuCluster {
+    display: none;
+  }
+
+  .mobileActions {
+    display: flex;
+  }
+
+  .mobileDropdownWrap {
+    display: block;
+  }
+}
+
+@media (max-width: 640px) {
+  .wrap {
+    padding: 0.85rem;
+  }
+
+  .brandTitle {
+    font-size: 0.88rem;
+  }
+
+  .brandSubtitle {
+    font-size: 0.7rem;
+  }
+
+  .logoFrame {
+    width: 3.35rem;
+    height: 3.35rem;
+  }
+}

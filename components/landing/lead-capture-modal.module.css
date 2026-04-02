@@ -1,0 +1,70 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+  background: var(--color-overlay);
+  backdrop-filter: blur(8px);
+}
+
+.dialog {
+  width: min(100%, 34rem);
+  padding: 1.5rem;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.closeButton {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--color-ink);
+  font-size: 1.75rem;
+  line-height: 1;
+}
+
+.title {
+  margin: 1.25rem 0 0;
+  font-family: var(--font-accent);
+  font-size: clamp(1.85rem, 4vw, 2.5rem);
+  line-height: 1.02;
+  letter-spacing: var(--letter-spacing-tight);
+}
+
+.description {
+  margin: 1rem 0 0;
+  color: var(--color-ink-soft);
+  font-size: var(--font-size-body-large);
+  line-height: var(--line-height-body);
+}
+
+.fields {
+  display: grid;
+  gap: 0.9rem;
+  margin: 1.5rem 0 2rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+  color: var(--color-ink);
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.fieldPlaceholder {
+  height: 3.25rem;
+  border: 1px solid var(--color-border);
+  border-radius: 1rem;
+  background:
+    linear-gradient(90deg, rgba(255, 255, 255, 0.62), rgba(234, 246, 251, 0.94), rgba(255, 255, 255, 0.62));
+}
